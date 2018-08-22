@@ -1,0 +1,1 @@
+Nanoleaf Aurora light panel integration for Streamlabs Chatbot.
