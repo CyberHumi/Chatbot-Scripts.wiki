@@ -15,7 +15,7 @@ In order to properly use Python Scripts within Streamlabs Chatbot you need to ha
 [https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi)
 
 * Python 3.x\
-In order to properly use Python Scripts within Python interface for Nanoleaf Aurora you need to have Python 3.x installed. \
+In order to properly use the Python interface for Nanoleaf Aurora you need to have Python 3.x installed. \
 [https://www.python.org/downloads/](https://www.python.org/downloads/)
 
 * Python interface for Nanoleaf Aurora\
