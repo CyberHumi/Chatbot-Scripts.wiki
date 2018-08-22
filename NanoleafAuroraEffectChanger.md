@@ -1,4 +1,11 @@
-Nanoleaf Aurora light panel integration for Streamlabs Chatbot.
+Nanoleaf Aurora light panel integration for Streamlabs Chatbot.\
+Change the light effect with a chat command or when an event occurs.
+
+Possible Events: Follow, Subscription, Donation, Cheer, Host and Raid\
+Supported streaming services: Twitch, Mixer, YouTube
+
+## Requirements
+You will need the following software, if you want to use this script.
 
 * Streamlabs Chatbot\
 [https://streamlabs.com/chatbot](https://streamlabs.com/chatbot)
@@ -15,6 +22,6 @@ In order to properly use Python Scripts within Python interface for Nanoleaf Aur
 [https://github.com/software-2/nanoleaf](https://github.com/software-2/nanoleaf)
 
 * websocket-client\
-For Python 3 you need also this websocket client.\
+For Python 3 you also need this websocket client.\
 [https://github.com/websocket-client/websocket-client](https://github.com/websocket-client/websocket-client)
 
