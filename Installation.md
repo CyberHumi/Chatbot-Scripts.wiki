@@ -37,7 +37,7 @@ Start -> Python 3.7 -> IDLE (Python 3.7 64-bit)\
 (By default it should be `C:\Users\<Username>\AppData\Roaming\Streamlabs\Streamlabs Chatbot\Services\Scripts`)
 7. Go back to the "Scripts" tab in SL Chatbot and rightclick the background and click "Reload Scripts".
 Afterwards the list of installed scripts should appear and you can start configuring those.\
-8. Rightclick on the "NA Effect Changer" script and click "Insert API Key".
+8. Rightclick on the "NA Effect Changer" script and click "Insert API Key".\
 \
 ![SLCB Scripts](https://github.com/CyberHumi/Documents/blob/master/images/slcb.png)
 9. Customize "NA Effect Changer" parameters.\
