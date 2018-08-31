@@ -18,9 +18,9 @@ Click on the cogwheel in the top right and set your Python directory to the `Lib
 ![Python 3.7 #2](https://github.com/CyberHumi/Documents/blob/master/images/python37%232.png) \
 ![Python 3.7 #3](https://github.com/CyberHumi/Documents/blob/master/images/python37%233.png) \
 \
-Download and install nanoleaf interface (C:\Python36\Scripts\pip install nanoleaf --upgrade) \
-If necessary upgrade pip (C:\Python36\python -m pip install --upgrade pip)\
-Download and install websocket-client (C:\Python36\Scripts\pip install websocket-client)\
+Download and install nanoleaf interface (C:\Python37\Scripts\pip install nanoleaf --upgrade) \
+If necessary upgrade pip (C:\Python37\python -m pip install --upgrade pip)\
+Download and install websocket-client (C:\Python37\Scripts\pip install websocket-client)\
 \
 ![Python 3.7 #4](https://github.com/CyberHumi/Documents/blob/master/images/python37%234.png)
 5. Get a Nanoleaf Aurora auth. token:\
@@ -42,7 +42,7 @@ Afterwards the list of installed scripts should appear and you can start configu
 ![SLCB Scripts](https://github.com/CyberHumi/Documents/blob/master/images/slcb.png)
 9. Customize "NA Effect Changer" parameters.\
 Insert Nanoleaf Aurora IP and token from step 5.\
-Insert Python3 installation directory. (By default it should be `C:\Python36`)\
+Insert Python3 installation directory. (By default it should be `C:\Python37`)\
 (Configure the Nanoleaf Aurora effects with your Android or iOS app)\
 Insert effect name and effect duration under the event which should trigger the effect change.\
 \
