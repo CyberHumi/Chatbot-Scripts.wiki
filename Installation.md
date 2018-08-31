@@ -11,7 +11,7 @@ Click on the cogwheel in the top right and set your Python directory to the `Lib
 \
 ![Python Lib path](https://github.com/CyberHumi/Documents/blob/master/images/slcb_python.png)
 4. Download and install Python 3.7 or newer for nanoleaf interface:\
-[https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe)\
+[https://www.python.org/downloads/](https://www.python.org/downloads/)\
 \
 ![Python 3.7 #1](https://github.com/CyberHumi/Documents/blob/master/images/python37%231.png) \
 ![Python 3.7 #2](https://github.com/CyberHumi/Documents/blob/master/images/python37%232.png) \
