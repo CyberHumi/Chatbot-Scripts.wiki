@@ -17,6 +17,7 @@ Click on the cogwheel in the top right and set your Python directory to the `Lib
 ![Python 3.7 #2](https://github.com/CyberHumi/Documents/blob/master/images/python37%232.png) \
 ![Python 3.7 #3](https://github.com/CyberHumi/Documents/blob/master/images/python37%233.png) \
 \
+Open Windows command prompt as administrator\
 Download and install nanoleaf interface (C:\Python37\Scripts\pip install nanoleaf --upgrade) \
 If necessary upgrade pip (C:\Python37\python -m pip install --upgrade pip)\
 Download and install websocket-client (C:\Python37\Scripts\pip install websocket-client)\
