@@ -2,7 +2,7 @@
 [https://streamlabs.com/chatbot](https://streamlabs.com/chatbot) 
   
 2. Download and install Python 2.7.13 since that's needed for Chatbot and the Script features:\
-[https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi) 
+[https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi) \
 ![Python 2.7.13 #1](https://github.com/CyberHumi/Documents/blob/master/images/python2713%231.png) \
 ![Python 2.7.13 #2](https://github.com/CyberHumi/Documents/blob/master/images/python2713%232.png) \
 
