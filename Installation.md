@@ -43,7 +43,7 @@ Afterwards the list of installed scripts should appear and you can start configu
 9. Customize "NA Effect Changer" parameters.\
 Insert Nanoleaf Aurora IP and token from step 5.\
 Insert Python3 installation directory. (By default it should be `C:\Python37`)\
-(Configure the Nanoleaf Aurora effects with your Android or iOS app)\
+Configure the Nanoleaf Aurora effects with your Android or iOS app\
 Insert effect name and effect duration under the event which should trigger the effect change.\
 \
 ![NAEC Settings](https://github.com/CyberHumi/Documents/blob/master/images/slcb_altsmall.png)
