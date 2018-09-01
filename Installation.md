@@ -7,7 +7,7 @@
 ![Python 2.7.13 #1](https://github.com/CyberHumi/Documents/blob/master/images/python2713%231.png) \
 ![Python 2.7.13 #2](https://github.com/CyberHumi/Documents/blob/master/images/python2713%232.png)
 
-3. Open the Streamlabs Chatbot and go to the "Scripts" tab in the left sidebar.\
+3. Open the Streamlabs Chatbot and go to the `Scripts` tab in the left sidebar.\
 Click on the cogwheel in the top right and set your Python directory to the `Lib` folder where you installed Python\
 (By default it should be `C:\Python27\Lib`).\
 \
@@ -38,7 +38,7 @@ Start -> Python 3.7 -> IDLE (Python 3.7 64-bit)\
 \
 ![NA generate token](https://github.com/CyberHumi/Documents/blob/master/images/nanoleaf_token.png)
 
-6. Import the "NA Effect Changer" script into the SL Chatbot. You can use the Import function via the button on the top right in the "Scripts" tab.\
+6. Import the `NA Effect Changer` script into the SL Chatbot. You can use the Import function via the button on the top right in the `Scripts` tab.\
 (By default it should be `C:\Users\<Username>\AppData\Roaming\Streamlabs\Streamlabs Chatbot\Services\Scripts`)
 
 7. Go back to the `Scripts` tab in SL Chatbot and rightclick the background and click `Reload Scripts`.
