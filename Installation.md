@@ -3,14 +3,15 @@
   
 2. Download and install Python 2.7.13 since that's needed for Chatbot and the Script features:\
 [https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi) \
+\
 ![Python 2.7.13 #1](https://github.com/CyberHumi/Documents/blob/master/images/python2713%231.png) \
-![Python 2.7.13 #2](https://github.com/CyberHumi/Documents/blob/master/images/python2713%232.png) \
+![Python 2.7.13 #2](https://github.com/CyberHumi/Documents/blob/master/images/python2713%232.png)
 
 3. Open the Streamlabs Chatbot and go to the "Scripts" tab in the left sidebar.\
 Click on the cogwheel in the top right and set your Python directory to the `Lib` folder where you installed Python\
 (By default it should be `C:\Python27\Lib`).\
 \
-![Python Lib path](https://github.com/CyberHumi/Documents/blob/master/images/slcb_python.png)\
+![Python Lib path](https://github.com/CyberHumi/Documents/blob/master/images/slcb_python.png)
 
 4. Download and install Python 3.6 or newer for nanoleaf interface:\
 [https://www.python.org/downloads/](https://www.python.org/downloads/)\
