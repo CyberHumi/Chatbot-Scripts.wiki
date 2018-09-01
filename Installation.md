@@ -1,6 +1,6 @@
 1. Download the current Streamlabs Chatbot version:\
 https://streamlabs.com/chatbot\
-\
+ \
 2. Download and install Python 2.7.13 since that's needed for Chatbot and the Script features:\
 [https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi) \
 \
