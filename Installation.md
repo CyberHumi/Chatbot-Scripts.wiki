@@ -28,7 +28,7 @@ Download and install websocket-client (`C:\Python37\Scripts\pip install websocke
 ![Python 3.7 #4](https://github.com/CyberHumi/Documents/blob/master/images/python37%234.png)
 
 5. Get a Nanoleaf Aurora auth. token:\
-Start -> Python 3.7 -> IDLE (Python 3.7 64-bit)\
+`Start` &rarr; `Python 3.7` &rarr; `IDLE (Python 3.7 64-bit)`\
 \
 &gt;&gt;&gt; from nanoleaf import setup\
 &gt;&gt;&gt; ipAddressList = setup.find_auroras()\
