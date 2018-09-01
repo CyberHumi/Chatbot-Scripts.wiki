@@ -36,13 +36,13 @@ Start -> Python 3.7 -> IDLE (Python 3.7 64-bit)\
 &gt;&gt;&gt; token = setup.generate_auth_token("192.168.x.y")\
 &gt;&gt;&gt; print(token)\
 \
-![NA generate token](https://github.com/CyberHumi/Documents/blob/master/images/nanoleaf_token.png)\
+![NA generate token](https://github.com/CyberHumi/Documents/blob/master/images/nanoleaf_token.png)
 
 6. Import the "NA Effect Changer" script into the SL Chatbot. You can use the Import function via the button on the top right in the "Scripts" tab.\
-(By default it should be `C:\Users\<Username>\AppData\Roaming\Streamlabs\Streamlabs Chatbot\Services\Scripts`)\
+(By default it should be `C:\Users\<Username>\AppData\Roaming\Streamlabs\Streamlabs Chatbot\Services\Scripts`)
 
 7. Go back to the "Scripts" tab in SL Chatbot and rightclick the background and click "Reload Scripts".
-Afterwards the list of installed scripts should appear and you can start configuring those.\
+Afterwards the list of installed scripts should appear and you can start configuring those.
 
 8. Rightclick on the "NA Effect Changer" script and click "Insert API Key".\
 \
@@ -56,10 +56,10 @@ Insert effect name and effect duration under the event which should trigger the 
 \
 ![NAEC Settings #1](https://github.com/CyberHumi/Documents/blob/master/images/slcb_altsmall.png)\
 ![NAEC Settings #2](https://github.com/CyberHumi/Documents/blob/master/images/config_effects.png)\
-Please note: The names are case-sensitive\
+Please note: The names are case-sensitive
 
 10. Go back to the `Scripts` tab in Chatbot and rightclick the background and click "Reload Scripts" again.
-This generates the file NAEC_SLCB_CLIENT.bat. You can find it in the script folder.\
+This generates the file NAEC_SLCB_CLIENT.bat. You can find it in the script folder.
 
 11. Execute NAEC_SLCB_CLIENT.bat while Streamlabs Chatbot is running. Do not close the Command Prompt window.\
 \
