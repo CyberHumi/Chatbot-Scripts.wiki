@@ -21,9 +21,9 @@ Click on the cogwheel in the top right and set your Python directory to the `Lib
 ![Python 3.7 #3](https://github.com/CyberHumi/Documents/blob/master/images/python37%233.png) \
 \
 Open Windows command prompt as administrator\
-Download and install nanoleaf interface (C:\Python37\Scripts\pip install nanoleaf --upgrade) \
-If necessary upgrade pip (C:\Python37\python -m pip install --upgrade pip)\
-Download and install websocket-client (C:\Python37\Scripts\pip install websocket-client)\
+Download and install nanoleaf interface (`C:\Python37\Scripts\pip install nanoleaf --upgrade`) \
+If necessary upgrade pip (`C:\Python37\python -m pip install --upgrade pip`)\
+Download and install websocket-client (`C:\Python37\Scripts\pip install websocket-client`)\
 \
 ![Python 3.7 #4](https://github.com/CyberHumi/Documents/blob/master/images/python37%234.png)
 
@@ -41,14 +41,14 @@ Start -> Python 3.7 -> IDLE (Python 3.7 64-bit)\
 6. Import the "NA Effect Changer" script into the SL Chatbot. You can use the Import function via the button on the top right in the "Scripts" tab.\
 (By default it should be `C:\Users\<Username>\AppData\Roaming\Streamlabs\Streamlabs Chatbot\Services\Scripts`)
 
-7. Go back to the "Scripts" tab in SL Chatbot and rightclick the background and click "Reload Scripts".
+7. Go back to the `Scripts` tab in SL Chatbot and rightclick the background and click `Reload Scripts`.
 Afterwards the list of installed scripts should appear and you can start configuring those.
 
-8. Rightclick on the "NA Effect Changer" script and click "Insert API Key".\
+8. Rightclick on the `NA Effect Changer` script and click `Insert API Key`.\
 \
 ![SLCB Scripts](https://github.com/CyberHumi/Documents/blob/master/images/slcb.png)
 
-9. Customize "NA Effect Changer" parameters.\
+9. Customize `NA Effect Changer` parameters.\
 Insert Nanoleaf Aurora IP and token from step 5.\
 Insert Python3 installation directory. (By default it should be `C:\Python37`)\
 Configure the Nanoleaf Aurora effects with your Android or iOS app\
@@ -58,7 +58,7 @@ Insert effect name and effect duration under the event which should trigger the 
 ![NAEC Settings #2](https://github.com/CyberHumi/Documents/blob/master/images/config_effects.png)\
 Please note: The names are case-sensitive
 
-10. Go back to the `Scripts` tab in Chatbot and rightclick the background and click "Reload Scripts" again.
+10. Go back to the `Scripts` tab in Chatbot and rightclick the background and click `Reload Scripts` again.
 This generates the file NAEC_SLCB_CLIENT.bat. You can find it in the script folder.
 
 11. Execute NAEC_SLCB_CLIENT.bat while Streamlabs Chatbot is running. Do not close the Command Prompt window.\
