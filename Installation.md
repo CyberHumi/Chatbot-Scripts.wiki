@@ -46,7 +46,10 @@ Insert Python3 installation directory. (By default it should be `C:\Python37`)\
 Configure the Nanoleaf Aurora effects with your Android or iOS app\
 Insert effect name and effect duration under the event which should trigger the effect change.\
 \
-![NAEC Settings](https://github.com/CyberHumi/Documents/blob/master/images/slcb_altsmall.png)
+![NAEC Settings #1](https://github.com/CyberHumi/Documents/blob/master/images/slcb_altsmall.png)\
+![NAEC Settings #2](https://github.com/CyberHumi/Documents/blob/master/images/config_effects.png)\
+\
+Please note: The names are case-sensitive
 10. Go back to the `Scripts` tab in Chatbot and rightclick the background and click "Reload Scripts" again.
 This generates the file NAEC_SLCB_CLIENT.bat. You can find it in the script folder.
 11. Execute NAEC_SLCB_CLIENT.bat while Streamlabs Chatbot is running. Do not close the Command Prompt window.\
