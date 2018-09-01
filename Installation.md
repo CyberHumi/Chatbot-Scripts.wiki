@@ -64,3 +64,5 @@ This generates the file NAEC_SLCB_CLIENT.bat. You can find it in the script fold
 11. Execute NAEC_SLCB_CLIENT.bat while Streamlabs Chatbot is running. Do not close the Command Prompt window.\
 \
 ![NAEC_SLCB_CLIENT](https://github.com/CyberHumi/Documents/blob/master/images/wsclient.png)
+
+For toubleshooting look [here](https://github.com/CyberHumi/Chatbot-Scripts/wiki/FAQ---Troubleshooting) or feel free and open a new [issue](https://github.com/CyberHumi/Chatbot-Scripts/issues).
