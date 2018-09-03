@@ -36,7 +36,9 @@ Download and install websocket-client (`C:\Python37\Scripts\pip install websocke
 &gt;&gt;&gt; token = setup.generate_auth_token("192.168.x.y")\
 &gt;&gt;&gt; print(token)\
 \
-![NA generate token](https://github.com/CyberHumi/Documents/blob/master/images/nanoleaf_token.png)
+![NA generate token](https://github.com/CyberHumi/Documents/blob/master/images/nanoleaf_token.png) \
+\
+Note the IP address and token. You need them later.
 
 6. Import the `NA Effect Changer` script into the SL Chatbot. You can use the Import function via the button on the top right in the `Scripts` tab.\
 (By default it should be `C:\Users\<Username>\AppData\Roaming\Streamlabs\Streamlabs Chatbot\Services\Scripts`)
