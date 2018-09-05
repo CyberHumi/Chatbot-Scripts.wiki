@@ -67,4 +67,7 @@ This generates the file NAEC_SLCB_CLIENT.bat. You can find it in the script fold
 \
 ![NAEC_SLCB_CLIENT](https://github.com/CyberHumi/Documents/blob/master/images/wsclient.png)
 
-For troubleshooting look [here](https://github.com/CyberHumi/Chatbot-Scripts/wiki/FAQ---Troubleshooting) or feel free and open a new [issue](https://github.com/CyberHumi/Chatbot-Scripts/issues).
+For troubleshooting
+* [FAQ / Troubleshooting](https://github.com/CyberHumi/Chatbot-Scripts/wiki/FAQ---Troubleshooting)
+* [open issue](https://github.com/CyberHumi/Chatbot-Scripts/issues)
+* [Discord #scripts](https://discord.gg/qJb6F4n)
