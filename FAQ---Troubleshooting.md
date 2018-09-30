@@ -1,5 +1,5 @@
 Q:\
-I you got "not supported between instances of 'float' and 'NoneType'" messages\
+I got  a "not supported between instances of 'float' and 'NoneType'" messages\
 \
 ![NAEC_SLCB_CLIENT](https://github.com/CyberHumi/Documents/blob/master/images/python37%235.png)
 \
