@@ -10,6 +10,6 @@ Upgrade the package (`C:\Python37\Scripts\pip install websocket-client --upgrade
 There is currently (version 0.53.0) a bug in the python. \
 Downgrade the websocket-client:
 
-`C:\Python37\Scripts\pip show websocket-client` \ 
-`C:\Python37\Scripts\pip uninstall websocket-client` \ 
+`C:\Python37\Scripts\pip show websocket-client` \
+`C:\Python37\Scripts\pip uninstall websocket-client` \
 `C:\Python37\Scripts\pip install -Iv websocket-client==0.48.0`
