@@ -18,7 +18,7 @@ Click on the cogwheel in the top right and set your Python directory to the `Lib
 
 5. Rightclick on the `Nanoleaf Integration for SLCB` script and click `Insert API Key`.\
 \
-![SLCB Scripts](https://github.com/CyberHumi/Documents/blob/master/images/slcb.png)
+![SLCB Scripts](https://github.com/CyberHumi/Documents/blob/master/images/NI4SLCB%231.png)
 
 6. Customize "Nanoleaf Integration" parameters.\
 Define a master and up to 10 additional chat commands.
